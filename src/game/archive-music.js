@@ -34,6 +34,11 @@
 
 import { pic, vid } from './archive-pic.js';
 
+// A track off the LP, with a button to play it.
+const track = (file, title, by) =>
+  `<p class="md-track" data-track="${title}"><b>${title}</b> <small>${by}</small>`
+  + `<audio preload="none" src="assets/media/web/mirrordisc/${file}.m4a"></audio></p>`;
+
 // The two listing sheets go across the column rather than floated small: they
 // are documents, and the whole point of them is that the bands are readable.
 const sheet = (name, cap) =>
@@ -665,6 +670,11 @@ export const VENUE_SITES = [
       '',
       '  total playing time             39:30',
       '</pre>',
+      // Four of the nine, supplied by meme.
+      track('imperfection-is-the-soul', '4. imperfection is the soul', 'tome'),
+      track('whatever-you-say', '7. whatever you say', 'meme / tome / burgan / banks'),
+      track('frontier', '8. frontier', 'tome'),
+      track('epiphany', '9. epiphany', 'meme / tome'),
 
       '<h2>LINKS</h2>',
       '<p>To view the promo video to the forthcoming Invisible DVD release',
@@ -867,6 +877,8 @@ export const VENUE_SITES = [
       '<p>He is survived by his sister Amy.</p>',
       '<p>Joe will be greatly missed. Rest in peace.</p>',
       '<p><br>David Meme<br><small>December 2026</small></p>',
+      '<br>',
+      track('epiphany', 'epiphany', 'meme / tome, from <i>Invisible</i>, 2001'),
       '</div>',
     ],
   },

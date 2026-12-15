@@ -7969,7 +7969,14 @@ function nsStopBehaviours() {
   _nsTimers = [];
   for (const r of _reels) r.stop();
   _reels = [];
+  // A player on the page stops with the page: shutting the window only hides
+  // it, and a hidden player would go on sounding with nothing to press.
+  for (const m of nsPageEl.querySelectorAll('audio, video')) m.pause();
 }
+// One at a time. Starting a track stops whichever was running.
+nsPageEl.addEventListener('play', (e) => {
+  for (const m of nsPageEl.querySelectorAll('audio, video')) if (m !== e.target) m.pause();
+}, true);
 
 // THE REEL. Stills that fade one into the next, each holding for its own time
 // (data-ms), with a narration under a still (data-audio) and a quieter track
@@ -8175,8 +8182,48 @@ function openReelOverlay() {
   window.addEventListener('keydown', onKey, true);
   _reelOverlay = { el, onKey, player: startReel(el.querySelector('.stills-reel'), el, { onClose: closeReelOverlay }) };
 }
+// A TRACK WITH A SMALL PLAYER. The audio element on a p[data-track] carries no
+// controls of its own: it gets a play mark in front of the title and, once it
+// has been started, a hairline under it that fills, with the time at the end.
+// A click on the line goes to that point.
+function nsTrack(p) {
+  const au = p.querySelector('audio');
+  if (!au) return;
+  const name = p.getAttribute('data-track');
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'trk-btn';
+  const line = document.createElement('span');
+  line.className = 'trk-line';
+  line.innerHTML = '<i></i>';
+  const time = document.createElement('span');
+  time.className = 'trk-time';
+  const mmss = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+  const draw = () => {
+    btn.textContent = au.paused ? '\u25B6\uFE0E' : '\u275A\u275A';
+    btn.setAttribute('aria-label', `${au.paused ? 'Play' : 'Pause'} ${name}`);
+    if (!au.paused) p.classList.add('started');
+    const d = au.duration || 0;
+    line.firstChild.style.width = d ? `${(100 * au.currentTime) / d}%` : '0';
+    time.textContent = d ? `${mmss(au.currentTime)} / ${mmss(d)}` : '';
+  };
+  btn.addEventListener('click', () => { if (au.paused) au.play().catch(() => {}); else au.pause(); });
+  line.addEventListener('click', (e) => {
+    const r = line.getBoundingClientRect();
+    if (au.duration) au.currentTime = au.duration * Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
+  });
+  for (const ev of ['play', 'pause', 'ended', 'timeupdate', 'loadedmetadata']) au.addEventListener(ev, draw);
+  const row = document.createElement('span');
+  row.className = 'trk-row';
+  row.append(line, time);
+  p.prepend(btn);
+  p.append(row);
+  draw();
+}
+
 function nsPageBehaviours(html, v) {
   nsStopBehaviours();
+  for (const p of nsPageEl.querySelectorAll('p[data-track]')) nsTrack(p);
   if (!web) return;
   if (!web.read) web.read = new Set();
   // What was read is recorded under every name the page answers to: the
