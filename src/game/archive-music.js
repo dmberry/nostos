@@ -866,7 +866,7 @@ export const VENUE_SITES = [
       'Mirrordisc, his own record label.</p>',
       '<p>He is survived by his sister Amy.</p>',
       '<p>Joe will be greatly missed. Rest in peace.</p>',
-      '<p>meme<br><small>December 2026</small></p>',
+      '<p><br>David Meme<br><small>December 2026</small></p>',
       '</div>',
     ],
   },
