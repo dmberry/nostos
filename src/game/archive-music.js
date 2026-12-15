@@ -633,13 +633,13 @@ export const VENUE_SITES = [
       '<img class="md-logo" src="assets/media/web/mirrordisc-logo.jpg" alt="Mirrordisc logo">',
       '<span class="md-nav">HOME &nbsp; MUSIC &nbsp; '
       + '<a href="homepage.mac.com/mirrordisc/artists">ARTISTS</a> &nbsp; '
-      + '<a href="homepage.mac.com/mirrordisc/about">ABOUT</a> &nbsp; LINKS</span>',
+      + '<a href="homepage.mac.com/mirrordisc/about">ABOUT</a> &nbsp; LINKS &nbsp; <a href="homepage.mac.com/mirrordisc/joe">IN&nbsp;MEMORY</a></span>',
       '</div>',
       '<hr>',
       '<p>Mirrordisc Productions is a small Brighton based independent record label</p>',
       '<p>currently specialising in downbeat electronica and video art.</p>',
       '<p><small>Run by <b>Joe Plant</b>.</small></p>',
-      '<p><a href="homepage.mac.com/mirrordisc/joe">In memory of Joseph Plant</a></p>',
+      '<p class="md-mem"><a href="homepage.mac.com/mirrordisc/joe">In memory of Joseph Plant</a></p>',
 
       '<h2>MUSIC</h2>',
       pic('mirrordisc-cover', 'md lp 000. Letters coming up out of the black and going back down into it.', 'r'),
@@ -713,7 +713,7 @@ export const VENUE_SITES = [
       '<img class="md-logo" src="assets/media/web/mirrordisc-logo.jpg" alt="Mirrordisc logo">',
       '<span class="md-nav"><a href="homepage.mac.com/mirrordisc">HOME</a> &nbsp; '
       + 'MUSIC &nbsp; <a href="homepage.mac.com/mirrordisc/artists">ARTISTS</a>'
-      + ' &nbsp; ABOUT &nbsp; LINKS</span>',
+      + ' &nbsp; ABOUT &nbsp; LINKS &nbsp; <a href="homepage.mac.com/mirrordisc/joe">IN&nbsp;MEMORY</a></span>',
       '</div>',
       '<hr>',
       '<h2>About</h2>',
@@ -768,7 +768,7 @@ export const VENUE_SITES = [
       '<img class="md-logo" src="assets/media/web/mirrordisc-logo.jpg" alt="Mirrordisc logo">',
       '<span class="md-nav"><a href="homepage.mac.com/mirrordisc">HOME</a> &nbsp; '
       + 'MUSIC &nbsp; ARTISTS &nbsp; '
-      + '<a href="homepage.mac.com/mirrordisc/about">ABOUT</a> &nbsp; LINKS</span>',
+      + '<a href="homepage.mac.com/mirrordisc/about">ABOUT</a> &nbsp; LINKS &nbsp; <a href="homepage.mac.com/mirrordisc/joe">IN&nbsp;MEMORY</a></span>',
       '</div>',
       '<hr>',
       '<h2>meme &amp; tome</h2>',
@@ -854,7 +854,7 @@ export const VENUE_SITES = [
       '<img class="md-logo" src="assets/media/web/mirrordisc-logo.jpg" alt="Mirrordisc logo">',
       '<span class="md-nav"><a href="homepage.mac.com/mirrordisc">HOME</a> &nbsp; '
       + 'MUSIC &nbsp; <a href="homepage.mac.com/mirrordisc/artists">ARTISTS</a>'
-      + ' &nbsp; <a href="homepage.mac.com/mirrordisc/about">ABOUT</a> &nbsp; LINKS</span>',
+      + ' &nbsp; <a href="homepage.mac.com/mirrordisc/about">ABOUT</a> &nbsp; LINKS &nbsp; IN&nbsp;MEMORY</span>',
       '</div>',
       '<hr>',
       '<div class="ns-prose">',

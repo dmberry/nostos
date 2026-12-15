@@ -8213,6 +8213,11 @@ function nsTrack(p) {
     if (au.duration) au.currentTime = au.duration * Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
   });
   for (const ev of ['play', 'pause', 'ended', 'timeupdate', 'loadedmetadata']) au.addEventListener(ev, draw);
+  // The game goes quiet under a track and comes back when it stops. Asked of
+  // the page each time, because one track starting is what stops another.
+  const quiet = () => sfx.hush(p.isConnected
+    && [...nsPageEl.querySelectorAll('p[data-track] audio')].some((m) => !m.paused && !m.ended));
+  for (const ev of ['play', 'pause', 'ended']) au.addEventListener(ev, quiet);
   const row = document.createElement('span');
   row.className = 'trk-row';
   row.append(line, time);

@@ -68,6 +68,8 @@ class Sound {
     const saved = loadSettings();
     this.ctx = null;
     this.master = null;
+    this.out = null;
+    this._hushed = false;
     // THREE LEVELS, not one. Everything used to hang off a single master, so
     // turning the music down turned the game down with it and there was no way
     // to have a quiet bed under loud footsteps (David, 2026-08-13). `master` is
@@ -123,7 +125,12 @@ class Sound {
 
       this.master = ctx.createGain();
       this.master.gain.value = MASTER_GAIN * this._volume;
-      this.master.connect(ctx.destination);
+      // One more gain after the master, which only hush() moves, so going quiet
+      // for something else never touches the volume that was set.
+      this.out = ctx.createGain();
+      this.out.gain.value = this._hushed ? 0 : 1;
+      this.master.connect(this.out);
+      this.out.connect(ctx.destination);
 
       // The two buses. Effects and ambience on one, the music bed and the
       // walkman on the other, so either can be turned down without touching
@@ -164,6 +171,20 @@ class Sound {
 
   get volume() {
     return this._volume;
+  }
+
+  // Everything the game is making, faded out and held there, or let back in.
+  // For when something that is not the game is playing. Not saved.
+  hush(on) {
+    if (!!on === this._hushed) return;
+    this._hushed = !!on;
+    try {
+      if (!this.ctx || !this.out) return;
+      const t = this.ctx.currentTime;
+      this.out.gain.cancelScheduledValues(t);
+      this.out.gain.setValueAtTime(this.out.gain.value, t);
+      this.out.gain.linearRampToValueAtTime(on ? 0 : 1, t + (on ? 0.8 : 2));
+    } catch (e) { /* ignore */ }
   }
 
   // The two that the Settings sliders drive. Both persisted, both independent
