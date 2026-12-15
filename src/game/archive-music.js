@@ -866,7 +866,7 @@ export const VENUE_SITES = [
       'finding after parties. A better person to drink with could not be found.</p>',
       '<p>He was lead guitarist in a number of bands but never quite found the',
       'right band, even though he was enormously talented as a lead guitarist. He',
-      'loved music, especially Spacemen 3. He also loved photography and',
+      'loved music, especially <i>Spacemen 3</i>. He also loved photography and',
       'experimented with video making.</p>',
       pic('memetome-2', 'Meme on the left, Joe on the right.', 'l'),
       '<p>His regular drinking place was',
