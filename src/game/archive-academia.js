@@ -203,6 +203,7 @@ DEPARTMENTS['usc.edu/marino'] = {
     '<p><small>Writing Program &middot; University of Southern California &middot;',
     'Los Angeles</small></p>',
     '<hr>',
+    pic('marino-beach', 'Mark C. Marino.', 'r'),
     '<p>Teaches writing. Works on <b>electronic literature</b> and on the reading',
     'of source code as a cultural text, which is a field he has contributed substantially to.</p>',
     '<h2>Critical code studies</h2>',

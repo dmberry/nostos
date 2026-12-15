@@ -318,7 +318,11 @@ export const THINKER_RINGS = [
      ['floyd-softwaredev.geocities.ws', 'Christiane Floyd'],
      ['democratic-rationalization.geocities.ws', 'Andrew Feenberg'],
      ['the-computational.geocities.ws', 'Ranjodh Singh Dhaliwal'],
-     ['xanadu-now.geocities.ws', 'Ted Nelson']]),
+     ['xanadu-now.geocities.ws', 'Ted Nelson'],
+     ['findingeliza.org', 'Finding ELIZA'],
+     ['spacewar1962.github.io/spacewar', 'Spacewar! (1962)'],
+     ['critical-code-studies.github.io/shrdlu', 'SHRDLU (1968-70)'],
+     ['vector-humanities.github.io/melville', 'The Melville Research Bench']]),
 
   ring('digital-humanities-ring.geocities.ws', 'DIGITAL HUMANITIES RING',
     'The Digital Humanities Ring', 'mediatheory',
