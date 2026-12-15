@@ -919,6 +919,7 @@ const CATEGORY_OF = {
   'stapledon-in-the-war.geocities.ws': 'Arts & Entertainment',
   'stapledon-and-wells.geocities.ws': 'Arts & Entertainment',
   'sussex.ac.uk/cvm': 'Education',
+  'sussex.ac.uk/silverstone': 'Education',
   'sussex.ac.uk/cvm/vector-studies': 'Education',
   'sussex.ac.uk/cvm/vector-medium': 'Education',
   'sussex.ac.uk/cvm/vector-culture': 'Education',

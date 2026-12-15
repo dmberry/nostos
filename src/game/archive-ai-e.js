@@ -347,6 +347,9 @@ const SAFETY = P('ai-safety-alignment.geocities.ws', 'SAFETY & ALIGNMENT',
     'accelerationists, the latter holding that the right move is to build faster,',
     'that caution is itself the risk. We did not resolve it. We did agree the two',
     'camps talk past each other by using “safety” to mean different timescales.</p>',
+    // Meme supplied by D. M. Berry; the four-panel template as it circulates on
+    // imgflip, film stills from Attack of the Clones (2002), used as commentary.
+    '<img class="indie-pic" src="assets/media/web/memes/ai-safer-01.jpg" alt="Four panels, two people in a meadow. He says: I gonna make AI safer. She smiles: By limiting the power of large corporations? He looks at her. She is not smiling: By limiting the power of large corporations?"><span class="indie-cap">sent round the group the next morning</span>',
     '<p>We also read the two open letters of 2023, the call for a pause on the',
     'largest experiments and the one-sentence statement putting extinction risk',
     'alongside pandemics and nuclear war. The law member pointed out that neither',

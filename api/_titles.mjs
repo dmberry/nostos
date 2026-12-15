@@ -1750,6 +1750,7 @@ export const TITLES = {
   "sussex.ac.uk/cvm/vector-medium": "The Vector Medium — Centre for Vector Media",
   "sussex.ac.uk/cvm/vector-studies": "Vector Studies — Centre for Vector Media",
   "sussex.ac.uk/media": "Media and Film — University of Sussex",
+  "sussex.ac.uk/silverstone": "The Silverstone Building — University of Sussex",
   "sussex.ac.uk/spt": "MA Social and Political Thought — University of Sussex",
   "sutherland-sketchpad.geocities.ws": "SKETCHPAD — the day the screen answered back",
   "suzanne-ciani.geocities.ws": "Suzanne Ciani &amp; the Buchla",
