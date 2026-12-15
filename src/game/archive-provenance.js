@@ -90,8 +90,15 @@ const BOARD = P('provenance-thread.geocities.ws', 'A THREAD',
     'different answer.</p>',
     '<p><b>reply from m_okafor:</b> Try it on something you wrote yourself.</p>',
     '<p><b>reply from hal_c:</b> I would rather not.</p>',
+    '<p><b>reply from tench_and_rope:</b> Somebody on the other board did one.',
+    'Different detector.</p>',
+    // Screen capture supplied by D. M. Berry, 9 December 2026. Pangram 4.1 on
+    // 797 words of Genesis 1, King James Version.
+    '<img class="wb-shot" src="assets/media/web/detector-human.jpg" alt="A detector&rsquo;s report on a text that begins In the beginning God created the heaven and the earth. 797 words scanned. Human Written, 100%.">',
+    '<p><b>reply from hal_c:</b> Human, then.</p>',
+    '<p><b>reply from m_okafor:</b> It says &ldquo;we believe&rdquo;.</p>',
     '<hr>',
-    '<p><small>thread archived. 31 replies, 12 shown.</small></p>',
+    '<p><small>thread archived. 31 replies, 15 shown.</small></p>',
   ]);
 
 // ---- the detector ------------------------------------------------------------

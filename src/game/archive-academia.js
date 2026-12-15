@@ -97,6 +97,7 @@ export const DEPARTMENTS = {
       '<p>All welcome. Tea from 3.45.</p>',
       '<p><small>Seminar list last updated before the suspension of teaching.',
       'The room is still on the timetable.</small></p>',
+      '<p data-track="An Office in Silverstone">An Office in Silverstone<audio preload="none" src="assets/media/web/office-silverstone.m4a"></audio></p>',
       '<h2>Publications</h2>',
       '<p>Repository not in store. 2,400 records referenced, none retrievable:',
       'the crawler followed the links and the repository answered each one with a',
