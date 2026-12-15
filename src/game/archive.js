@@ -633,6 +633,7 @@ const CATEGORY_OF = {
   'homepage.mac.com/mirrordisc': 'Arts & Entertainment',
   'homepage.mac.com/mirrordisc/about': 'Arts & Entertainment',
   'homepage.mac.com/mirrordisc/artists': 'Arts & Entertainment',
+  'homepage.mac.com/mirrordisc/joe': 'Arts & Entertainment',
   'hagleyroad.geocities.ws': 'Society & Culture',
   'uplands.geocities.ws': 'Education',
   'bristnallhall.geocities.ws': 'Education',

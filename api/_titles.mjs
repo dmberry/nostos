@@ -838,6 +838,7 @@ export const TITLES = {
   "homepage.mac.com/mirrordisc": "MIRRORDISC",
   "homepage.mac.com/mirrordisc/about": "MIRRORDISC — about",
   "homepage.mac.com/mirrordisc/artists": "MIRRORDISC — artists",
+  "homepage.mac.com/mirrordisc/joe": "MIRRORDISC: in memory of Joseph Plant",
   "homer-in-english.geocities.ws": "HOMER IN ENGLISH // four hundred years of trying",
   "homi-bhabha.geocities.ws": "LECTURE NOTES: hybridity &amp; the third space (Bhabha)",
   "homicide-life-on-the-street.geocities.ws": "HOMICIDE: LIFE ON THE STREET // the board (best episodes)",

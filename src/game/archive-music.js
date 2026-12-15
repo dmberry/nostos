@@ -634,6 +634,7 @@ export const VENUE_SITES = [
       '<p>Mirrordisc Productions is a small Brighton based independent record label</p>',
       '<p>currently specialising in downbeat electronica and video art.</p>',
       '<p><small>Run by <b>Joe Plant</b>.</small></p>',
+      '<p><a href="homepage.mac.com/mirrordisc/joe">In memory of Joseph Plant</a></p>',
 
       '<h2>MUSIC</h2>',
       pic('mirrordisc-cover', 'md lp 000. Letters coming up out of the black and going back down into it.', 'r'),
@@ -826,6 +827,44 @@ export const VENUE_SITES = [
       '<hr>',
       '<p class="md-foot"><i>Site designed by Joseph</i></p>',
       '<p class="md-foot"><small>Joe Plant, Mirrordisc Productions, Brighton.</small></p>',
+    ],
+  },
+  // ---- in memory of Joe Plant -------------------------------------------------
+  //
+  // Joe was a real person. These are a friend's memories of him, in very nearly
+  // the words they were given in. Add nothing to this page that did not come
+  // from somebody who knew him.
+  {
+    domain: 'homepage.mac.com/mirrordisc/joe',
+    name: 'JOE PLANT',
+    title: 'MIRRORDISC: in memory of Joseph Plant',
+    body: [
+      '<!--bg:mdisc-->',
+      '<div class="md-bar">',
+      '<img class="md-logo" src="assets/media/web/mirrordisc-logo.jpg" alt="Mirrordisc logo">',
+      '<span class="md-nav"><a href="homepage.mac.com/mirrordisc">HOME</a> &nbsp; '
+      + 'MUSIC &nbsp; <a href="homepage.mac.com/mirrordisc/artists">ARTISTS</a>'
+      + ' &nbsp; <a href="homepage.mac.com/mirrordisc/about">ABOUT</a> &nbsp; LINKS</span>',
+      '</div>',
+      '<hr>',
+      '<div class="ns-prose">',
+      '<h2>In memory of Joseph Plant</h2>',
+      pic('joe-vaughan-wales', 'Joe, on the right, with Vaughan. Wales.', 'r'),
+      '<p>I have just learned that Joe died two years ago.</p>',
+      '<p>He was always quick to laugh, fun to be with, and had a real knack for',
+      'finding after parties. A better person to drink with could not be found.</p>',
+      '<p>He was lead guitarist in a number of bands but never quite found the',
+      'right band, even though he was enormously talented as a lead guitarist. He',
+      'loved music, especially Spacemen 3. He also loved photography and',
+      'experimented with video making.</p>',
+      '<p>His regular drinking place was',
+      '<a href="theheartandhand.geocities.ws">the Heart and Hand</a> in Brighton.',
+      'He had many friends and colleagues there, and would spend many an evening',
+      'with them discussing music, plans for new projects and, of course,',
+      'Mirrordisc, his own record label.</p>',
+      '<p>Joe will be greatly missed. Rest in peace.</p>',
+      '<p>meme<br><small>December 2026</small></p>',
+      '</div>',
     ],
   },
   // ---- the pub ---------------------------------------------------------------
