@@ -151,7 +151,7 @@ export const PLACE_SITES = [
       pic('snow-terrace', 'Snow coming down hard under the street lamp, a brick terrace, a bench and the grit bin.'),
       pic('jew-street', 'Jew Street, Brighton, in full sun, sprayed from the pavement up to the first floor.'),
       pic('kafe-taps', 'A row of Belgian taps, Barbar and Kriek Boon at the near end, and a card in the window wanting a barman.', 'r'),
-      pic('shisha', 'Shisha on a terrace at night, two pipes going at one table and the cafe full behind.'),
+      pic('shisha', 'Shisha on a terrace at night: Graham Harman on the left, Bruno Latour on the right, and the cafe full behind.'),
       pic('cheese-counter', 'A cheese counter with handwritten tags: Comt&eacute;, Colston Bassett Stilton, Ossau Iraty, Langres, Vacherin Mont d&rsquo;Or, Rollright, and the salami hanging behind.'),
       pic('warehouse-wall', 'Six storeys of brick and blue drainpipe, a painted creature at the foot, and two windows lit.', 'r'),
       pic('taco-queen', 'Taco Queen, the menu in a plastic sleeve, three lines taped over.'),
