@@ -54,7 +54,8 @@ const C = [['alonzo-church.geocities.ws', 'Alonzo Church'], ['stephen-kleene.geo
   ['rozsa-peter.geocities.ws', 'Rozsa Peter'], ['martin-davis.geocities.ws', 'Martin Davis']];
 const D = [['grace-hopper.geocities.ws', 'Grace Hopper'], ['john-backus.geocities.ws', 'John Backus'],
   ['edsger-dijkstra.geocities.ws', 'Edsger Dijkstra'], ['donald-knuth.geocities.ws', 'Donald Knuth'],
-  ['tony-hoare.geocities.ws', 'Tony Hoare'], ['niklaus-wirth.geocities.ws', 'Niklaus Wirth']];
+  ['tony-hoare.geocities.ws', 'Tony Hoare'], ['niklaus-wirth.geocities.ws', 'Niklaus Wirth'],
+  ['z-notation.geocities.ws', 'The Z notation']];
 const E = [['richard-hamming.geocities.ws', 'Richard Hamming'], ['gregory-chaitin.geocities.ws', 'Gregory Chaitin'],
   ['ray-solomonoff.geocities.ws', 'Ray Solomonoff'], ['david-huffman.geocities.ws', 'David Huffman'],
   ['robert-fano.geocities.ws', 'Robert Fano'], ['andrey-markov.geocities.ws', 'Andrey Markov']];

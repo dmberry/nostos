@@ -52,6 +52,7 @@ const HABERMAS_PUBLIC = P('habermas-public-sphere.geocities.ws', 'PUBLIC SPHERE'
     'kept. The point is that the promise was real enough to be held against the',
     'reality, then and now. A norm you can appeal to is doing work even when it is',
     'broken.</p>',
+    '<img class="indie-pic" src="assets/media/web/fs/womens-petition-coffee.jpg" alt=""><span class="indie-cap"><i>The Womens Petition against Coffee</i>, London, 1674: the &ldquo;Grand Inconveniencies accruing to their Sex from the Excessive Use of that Drying, Enfeebling Liquor&rdquo;.</span>',
     '<div class="fs-aside"><p>Best line for an argument at the pub: the public',
     'sphere is not a place, it is a way people relate when they treat each other as',
     'owed a reason. A cafe can hold it. So can a mailing list. So, on a good day,',

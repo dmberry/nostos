@@ -397,6 +397,7 @@ const DIGITAL = P('critical-theory-and-the-digital.geocities.ws', 'CT + DIGITAL'
     'gadgets and found a critique of a whole administered life run as data. that',
     'life is the one that just seized up around us. the reading group carries on.',
     'Tuesdays, the hackspace, bring your own copy.</p>',
+    '<img class="indie-pic" src="assets/media/web/fs/dealwithit.jpg" alt=""><span class="indie-cap">Somebody posted this the week we started. #dealwithit</span>',
     '<hr>',
     '<p><small>counter: 00298 · best viewed at 800x600 · notes are collective, blame',
     'is mine · under construction, we are still on the reading · last updated 30',
