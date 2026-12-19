@@ -151,6 +151,7 @@ export const PLACE_SITES = [
       pic('snow-terrace', 'Snow coming down hard under the street lamp, a brick terrace, a bench and the grit bin.'),
       pic('jew-street', 'Jew Street, Brighton, in full sun, sprayed from the pavement up to the first floor.'),
       pic('kafe-taps', 'A row of Belgian taps, Barbar and Kriek Boon at the near end, and a card in the window wanting a barman.', 'r'),
+      pic('shisha', 'Shisha on a terrace at night, two pipes going at one table and the cafe full behind.'),
       pic('cheese-counter', 'A cheese counter with handwritten tags: Comt&eacute;, Colston Bassett Stilton, Ossau Iraty, Langres, Vacherin Mont d&rsquo;Or, Rollright, and the salami hanging behind.'),
       pic('warehouse-wall', 'Six storeys of brick and blue drainpipe, a painted creature at the foot, and two windows lit.', 'r'),
       pic('taco-queen', 'Taco Queen, the menu in a plastic sleeve, three lines taped over.'),
@@ -407,6 +408,7 @@ export const PLACE_SITES = [
       '<h2>Practical</h2>',
       pic('clouds-note', '&lsquo;CLOUDS&rsquo;, underlined, with arrows both ways. Nobody has the rest of the page.'),
       pic('bus-shelter-poster', 'A poster in a JCDecaux bus shelter: University of Sussex, Let&rsquo;s privatise things!', 'r'),
+      pic('sussex-minutes-source', 'Council and Committee Minutes, view source: dcterms.created 2019-02-27, dcterms.modified 2026-02-17.'),
       '<p>The 25 bus from the Old Steine, or the train from Brighton to Falmer, ' +
         'four minutes. The library shuts earlier than you want it to and the ' +
         'seminars run in rooms with no windows, and both facts will shape your ' +
@@ -1684,6 +1686,7 @@ export const PLACE_SITES = [
       pic('norwegian-flag', 'Up the pole and straight out. Flag days are in the almanac and people keep to them.', 'r'),
       pic('sankthans-bonfire', 'Built all afternoon and lit at about ten, when it is still not dark.', 'r'),
       pic('gilde-aquavit', 'Gilde Non Plus Ultra, twelve years, two glasses poured, red candles on the Christmas cloth.'),
+      pic('church-wedding', 'A wedding in Oslo: the bride on one side of the aisle, three in black tie on the other, the priest between them, and sun through the windows.', 'r'),
       pic('bilberries', 'Bl&aring;b&aelig;r, off the forest floor, in about forty minutes. Everything is stained for a week.'),
       pic('knekkebrod', 'Three, and the middle one is the brown cheese.', 'r'),
       '<p>You will get to the level where you understand everything and can say ' +

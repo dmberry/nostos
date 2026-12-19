@@ -1027,6 +1027,8 @@ export const THEORY_SITES = [
       'on the question of what can responsibly be calculated about a life. He came',
       'to the new machines already knowing that the interesting part is not the',
       'arithmetic, it is what people will let the arithmetic decide.</p>',
+      '<img class="wb-shot" src="assets/media/web/ai/mechanical-brains-typescript.jpg" alt="">',
+      '<p><small>A typescript page, page 7, corrected in ink: &ldquo;the prospect of medical diagnosis by mechanical brains. For a computer is only a super statistical clerk.&rdquo;</small></p>',
       '<h2>The phrase</h2>',
       '<p>He did not invent \u201cgiant brain\u201d, but the book is why it stuck.',
       'And he was careful in a way that almost nobody who repeated him was: the',
